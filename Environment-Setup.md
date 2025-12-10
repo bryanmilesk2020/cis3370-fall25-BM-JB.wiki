@@ -48,7 +48,7 @@ Adapter 1: Change to NAT or Bridged Adapter (for initial updates).
 (Forensics Best Practice): When you are ready to analyze evidence, switch the Network Adapter to Host-Only Adapter or Internal Network to completely isolate the VM and prevent accidental network contamination of evidence.
 
 
-**# III. Kali Linux Graphical Installation**
+# **III. Kali Linux Graphical Installation**
 
 Start the VM and select Graphical install from the boot menu.
 
