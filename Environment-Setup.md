@@ -70,7 +70,7 @@ Install GRUB Boot Loader: Select Yes.
 
 Finish the installation and allow the VM to reboot. Be sure to remove the ISO from the virtual CD drive after installation is complete (VirtualBox may prompt you).
 
-**# IV. Post-Installation & Tool Verification**
+# ** IV. Post-Installation & Tool Verification**
 
 Initial Updates: Open a terminal and run the following commands:
 
